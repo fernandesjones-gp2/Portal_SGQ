@@ -1,0 +1,8 @@
+{
+  "name": "Portal SGQ - Sistema de Gestão da Qualidade",
+  "description": "Portal completo do SGQ para centralização de Procedimentos (Books, GRDs, Políticas), Formulários, Gerenciamento de Riscos (Asana), Calibração de Equipamentos, Matriz de Competências (Power BI), Controle Semanal de Treinamentos e Informativos Corporativos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
